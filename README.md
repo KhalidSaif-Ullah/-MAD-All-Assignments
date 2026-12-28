@@ -1,2 +1,46 @@
-# -MAD-All-Assignments
-CS375 Mobile Application Development All assignments by Khalid Saif Ullah, 24732
+Mobile Application Development — Assignments
+
+University: Abasyn University Islamabad Campus
+Course: CS 375 Mobile Application Development
+Semester: Fall 2026
+Student: Khalid Saif Ullah
+Registration No.: 24732
+
+---
+
+Assignment Index
+
+This repository provides links to all four MAD assignments. Each assignment is maintained in its original GitHub repository.
+
+A1 — Restaurant App MVP
+
+"View Assignment 1" (https://github.com/KhalidSaif-Ullah/restaurant-app-mvp/tree/main/A1)
+
+A2 — Restaurant App Backend and API
+
+"View Assignment 2" (https://github.com/KhalidSaif-Ullah/restaurant-app-mvp/tree/main/A2)
+
+A3 — Mama Gul Communication App
+
+"View Assignment 3" (https://github.com/KhalidSaif-Ullah/mama-gul-communication)
+
+A4 — Assignment 4
+
+"View Assignment 4" (https://github.com/KhalidSaif-Ullah/mama-gul-communication/tree/master/A4)
+
+---
+Assignment Demo Videos
+
+- "Demo Video 1 — YouTube" (https://youtube.com/shorts/cgY5Ql5FgCo?si=DqPqZljED_2i5Qel)
+- "Demo Video 2 — YouTube" (https://youtube.com/shorts/aFsyGqa_ZVw?si=3K-7J4l0WIO-nWk5)
+- "Demo Video 3 — YouTube" (https://youtube.com/shorts/-ygngPshi4Y?si=qhuM4DYlg10XNAuV)
+---
+
+Original Project Repositories
+
+- "Restaurant App MVP — A1 and A2" (https://github.com/KhalidSaif-Ullah/restaurant-app-mvp)
+- "Mama Gul Communication — A3 and A4" (https://github.com/KhalidSaif-Ullah/mama-gul-communication)
+
+---
+
+Note: This repository serves as a central index for the four assignments. All source code and project files remain in their respective original repositories.
