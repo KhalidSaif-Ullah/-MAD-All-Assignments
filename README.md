@@ -30,10 +30,10 @@ A4 — Assignment 4
 
 ---
 Assignment Demo Videos
+- "A1 & A2 Demo Video — YouTube" (https://youtube.com/shorts/-ygngPshi4Y?si=qhuM4DYlg10XNAuV)
+- "A3 Demo Video 1 — YouTube" (https://youtube.com/shorts/cgY5Ql5FgCo?si=DqPqZljED_2i5Qel)
+- "A3 Demo Video 2 — YouTube" (https://youtube.com/shorts/aFsyGqa_ZVw?si=3K-7J4l0WIO-nWk5)
 
-- "Demo Video 1 — YouTube" (https://youtube.com/shorts/cgY5Ql5FgCo?si=DqPqZljED_2i5Qel)
-- "Demo Video 2 — YouTube" (https://youtube.com/shorts/aFsyGqa_ZVw?si=3K-7J4l0WIO-nWk5)
-- "Demo Video 3 — YouTube" (https://youtube.com/shorts/-ygngPshi4Y?si=qhuM4DYlg10XNAuV)
 ---
 
 Original Project Repositories
