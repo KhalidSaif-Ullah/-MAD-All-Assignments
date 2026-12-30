@@ -29,6 +29,21 @@ A4 — Assignment 4
 "View Assignment 4" (https://github.com/KhalidSaif-Ullah/mama-gul-communication/tree/master/A4)
 
 ---
+
+Semester Project — Mama Gul Communication
+
+Project: Mama Gul Communication
+Based on: Assignment 3 (A3)
+
+As an extension of the A3 presentation, the following advanced features were added to Mama Gul Communication as part of the Semester Project:
+
+- Product Price Management: Admin can change and update product prices, and customers can view the updated prices.
+- Product Availability: Customers can check product availability.
+- Admin Push Notifications: Admin receives push notifications when customers place orders.
+
+Project Repository:
+"Open Mama Gul Communication" (https://github.com/KhalidSaif-Ullah/mama-gul-communication)
+---
 Assignment Demo Videos
 - "A1 & A2 Demo Video — YouTube" (https://youtube.com/shorts/-ygngPshi4Y?si=qhuM4DYlg10XNAuV)
 - "A3 Demo Video 1 — YouTube" (https://youtube.com/shorts/cgY5Ql5FgCo?si=DqPqZljED_2i5Qel)
